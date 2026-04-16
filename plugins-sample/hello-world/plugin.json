@@ -1,0 +1,13 @@
+{
+  "name": "hello-world",
+  "version": "1.0.0",
+  "author": "KnowNote Team",
+  "description": "A simple Hello World plugin to demonstrate the plugin system",
+  "main": "index.js",
+  "keywords": ["example", "demo", "hello-world"],
+  "permissions": [
+    "ui:command",
+    "ui:dialog",
+    "storage:local"
+  ]
+}

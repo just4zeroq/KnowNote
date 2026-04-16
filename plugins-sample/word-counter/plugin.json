@@ -1,0 +1,14 @@
+{
+  "name": "word-counter",
+  "version": "1.0.0",
+  "author": "KnowNote Team",
+  "description": "A plugin that counts words and characters in the editor",
+  "main": "index.js",
+  "keywords": ["editor", "utility", "word-count"],
+  "permissions": [
+    "editor:read",
+    "editor:command",
+    "ui:toolbar",
+    "ui:command"
+  ]
+}
